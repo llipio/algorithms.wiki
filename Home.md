@@ -1,1 +1,1 @@
-Welcome to the algorithms wiki!
+[Git and branching](https://github.com/llipio/algorithms/wiki/Git-and-branching)
